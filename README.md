@@ -10,34 +10,36 @@
 
 ---
 
-### Featured Repositories
+<h3 align="center">Featured Repositories</h3>
 
+<div align="center">
 <table>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/Kaioguilherme1/NARA-NetBox-RAG-Assistant">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaioguilherme1&repo=NARA-NetBox-RAG-Assistant&theme=github_dark&title_color=93c5fd&icon_color=6366f1&bg_color=0d1117&border_color=30363d" alt="NARA-NetBox-RAG-Assistant"/>
-      </a>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Kaioguilherme1/NARA-NetBox-RAG-Assistant">NARA-NetBox-RAG-Assistant</a></strong><br/>
+      <sub>Intelligent RAG assistant with specialized agents and OpenAI-compatible APIs for NetBox documentation support and automated YAML generation.</sub><br/><br/>
+      <code>Python</code> <code>RAG</code> <code>LLM Agents</code> <code>NetBox</code>
     </td>
-    <td width="50%">
-      <a href="https://github.com/Kaioguilherme1/LabRedes-IaC">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaioguilherme1&repo=LabRedes-IaC&theme=github_dark&title_color=93c5fd&icon_color=6366f1&bg_color=0d1117&border_color=30363d" alt="LabRedes-IaC"/>
-      </a>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Kaioguilherme1/LabRedes-IaC">LabRedes-IaC</a></strong><br/>
+      <sub>Infrastructure as Code and reproducible lab automation developed with the RNP LabRedes research team (formerly Redes Abertas).</sub><br/><br/>
+      <code>IaC</code> <code>Containerlab</code> <code>Docker</code> <code>NetOps</code>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/Kaioguilherme1/nxdomain-flood-iforest-tcc">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaioguilherme1&repo=nxdomain-flood-iforest-tcc&theme=github_dark&title_color=93c5fd&icon_color=6366f1&bg_color=0d1117&border_color=30363d" alt="nxdomain-flood-iforest-tcc"/>
-      </a>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Kaioguilherme1/nxdomain-flood-iforest-tcc">nxdomain-flood-iforest-tcc</a></strong><br/>
+      <sub>Unsupervised One-Class Isolation Forest pipeline for NXDOMAIN Flood (DGA) detection directly over ISC BIND 9 query logs in 30s windows.</sub><br/><br/>
+      <code>Python</code> <code>Scikit-Learn</code> <code>BIND 9</code> <code>ML</code>
     </td>
-    <td width="50%">
-      <a href="https://github.com/Kaioguilherme1/dns-log-generator">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Kaioguilherme1&repo=dns-log-generator&theme=github_dark&title_color=93c5fd&icon_color=6366f1&bg_color=0d1117&border_color=30363d" alt="dns-log-generator"/>
-      </a>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Kaioguilherme1/dns-log-generator">dns-log-generator</a></strong><br/>
+      <sub>Deterministic stochastic DNS traffic simulator (SEED 129547711) modeling 25,000 clients, Zipf distributions, and native BIND 9 formatting.</sub><br/><br/>
+      <code>Python</code> <code>YAML</code> <code>BIND 9</code> <code>Simulation</code>
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
